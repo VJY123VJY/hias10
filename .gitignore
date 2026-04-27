@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+.venv/
+
+# Log data (never commit real event logs)
+logs/logs_data/events.jsonl
+logs/logs_data/relay.jsonl
+
+# IDE
+.vscode/
+.idea/
